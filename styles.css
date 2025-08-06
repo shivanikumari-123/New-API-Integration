@@ -1,0 +1,146 @@
+:root {
+  --bg-light: #f8f9fa;
+  --bg-dark: #1f1f1f;
+  --text-light: #333;
+  --text-dark: #f0f0f0;
+  --card-bg-light: white;
+  --card-bg-dark: #2a2a2a;
+  --primary: #007bff;
+  --primary-hover: #0056b3;
+  --shadow-light: rgba(0, 0, 0, 0.1);
+  --shadow-dark: rgba(255, 255, 255, 0.1);
+}
+
+/* Toggle dark mode */
+body.light-mode {
+  background-color: var(--bg-light);
+  color: var(--text-light);
+}
+
+body.dark-mode {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+/* Container styles */
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px var(--shadow-light);
+  background-color: var(--card-bg-light);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+body.dark-mode .container {
+  box-shadow: 0 8px 20px var(--shadow-dark);
+  background-color: var(--card-bg-dark);
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2.2em;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+/* Form section */
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  padding: 10px;
+  font-size: 1em;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 8px var(--primary);
+}
+
+/* Button styles */
+button {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transform: scale(1);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--primary-hover);
+  transform: scale(1.05);
+}
+
+/* News list items */
+#newsList > div {
+  border-bottom: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: transparent;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  border-radius: 8px;
+}
+
+#newsList > div:hover {
+  background-color: rgba(0,0,0,0.05);
+  transform: scale(1.01);
+}
+
+body.dark-mode #newsList > div:hover {
+  background-color: rgba(255,255,255,0.05);
+}
+
+#newsList h3 {
+  margin: 0;
+  font-size: 1.3em;
+}
+
+#newsList p {
+  margin: 5px 0;
+  color: inherit;
+}
+
+/* Dark theme override for inputs */
+body.dark-mode input, body.dark-mode select {
+  background-color: #333;
+  color: white;
+  border-color: #555;
+}
+
+body.dark-mode button {
+  background-color: #444;
+  color: white;
+}
+
+/* Theme Toggle Button */
+#toggleTheme {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#toggleTheme:hover {
+  background-color: var(--primary);
+  color: white;
+}

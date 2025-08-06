@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>News App</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/x-icon" href="path-to-your-icon/favicon.ico">
+
+
+
+</head>
+<body class="Light-mode">
+  <button id="toggleTheme">Toggle Theme</button>
+  <div class="container">
+    <h1>📰 News Fetcher</h1>
+
+    <div class="form">
+      <input type="text" id="search" placeholder="Search News...">
+      <select id="country">
+        <option value="in">India</option>
+        <option value="us">USA</option>
+        <option value="gb">UK</option>
+      </select>
+      <select id="category">
+        <option value="general">General</option>
+        <option value="technology">Technology</option>
+        <option value="sports">Sports</option>
+        <option value="health">Health</option>
+      </select>
+      <button id="getNewsBtn">Get News</button>
+    </div>
+
+    <div id="newsList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
